@@ -10,7 +10,7 @@ gdjs.evtsExt__ArrayTools__ObjectFillNumber.idToCallbackMap = new Map();
 gdjs.evtsExt__ArrayTools__ObjectFillNumber.GDObjectArgObjects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectFillNumber.userFunc0x1372af0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectFillNumber.userFunc0x10996b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -34,7 +34,7 @@ gdjs.evtsExt__ArrayTools__ObjectFillNumber.eventsList0 = function(runtimeScene, 
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectFillNumber.userFunc0x1372af0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectFillNumber.userFunc0x10996b8(runtimeScene, eventsFunctionContext);
 
 }
 

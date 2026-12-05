@@ -9,7 +9,7 @@ gdjs.evtsExt__ArrayTools__GlobalSplice = {};
 gdjs.evtsExt__ArrayTools__GlobalSplice.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ArrayTools__GlobalSplice.userFunc0xbd4c50 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__GlobalSplice.userFunc0xd61f00 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -32,7 +32,7 @@ gdjs.evtsExt__ArrayTools__GlobalSplice.eventsList0 = function(runtimeScene, even
 {
 
 
-gdjs.evtsExt__ArrayTools__GlobalSplice.userFunc0xbd4c50(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__GlobalSplice.userFunc0xd61f00(runtimeScene, eventsFunctionContext);
 
 }
 

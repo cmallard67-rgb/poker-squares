@@ -9,7 +9,7 @@ gdjs.evtsExt__ArrayTools__GlobalJoin = {};
 gdjs.evtsExt__ArrayTools__GlobalJoin.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ArrayTools__GlobalJoin.userFunc0xbe8e20 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__GlobalJoin.userFunc0xd4aaf0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -27,7 +27,7 @@ gdjs.evtsExt__ArrayTools__GlobalJoin.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__ArrayTools__GlobalJoin.userFunc0xbe8e20(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__GlobalJoin.userFunc0xd4aaf0(runtimeScene, eventsFunctionContext);
 
 }
 

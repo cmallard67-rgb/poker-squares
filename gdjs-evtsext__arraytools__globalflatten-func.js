@@ -9,7 +9,7 @@ gdjs.evtsExt__ArrayTools__GlobalFlatten = {};
 gdjs.evtsExt__ArrayTools__GlobalFlatten.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ArrayTools__GlobalFlatten.userFunc0x1021248 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__GlobalFlatten.userFunc0xd4be70 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -41,7 +41,7 @@ gdjs.evtsExt__ArrayTools__GlobalFlatten.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__ArrayTools__GlobalFlatten.userFunc0x1021248(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__GlobalFlatten.userFunc0xd4be70(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -10,7 +10,7 @@ gdjs.evtsExt__ArrayTools__ObjectShiftNumber.idToCallbackMap = new Map();
 gdjs.evtsExt__ArrayTools__ObjectShiftNumber.GDObjectArgObjects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectShiftNumber.userFunc0xba57a0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectShiftNumber.userFunc0xdf6d38 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -26,7 +26,7 @@ gdjs.evtsExt__ArrayTools__ObjectShiftNumber.eventsList0 = function(runtimeScene,
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectShiftNumber.userFunc0xba57a0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectShiftNumber.userFunc0xdf6d38(runtimeScene, eventsFunctionContext);
 
 }
 
