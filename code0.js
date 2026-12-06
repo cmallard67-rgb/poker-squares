@@ -327,7 +327,7 @@ gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects5= [];
 gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects6= [];
 
 
-gdjs.Untitled_32sceneCode.userFunc0xff4fb0 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0x119c8b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var h = window.location.hash || "";
@@ -342,7 +342,7 @@ gdjs.Untitled_32sceneCode.eventsList0 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xff4fb0(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x119c8b8(runtimeScene);
 
 }
 
@@ -551,7 +551,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x11a1e40 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd23bc8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const raw = runtimeScene.getVariables().get("NextRoundData").getAsString();
   const parts = raw.split(";");
@@ -570,7 +570,7 @@ gdjs.Untitled_32sceneCode.eventsList8 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x11a1e40(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd23bc8(runtimeScene);
 
 }
 
@@ -1187,7 +1187,7 @@ if (isConditionTrue_0) {
 
 };gdjs.Untitled_32sceneCode.mapOfGDgdjs_9546Untitled_959532sceneCode_9546GDCardSlotObjects1Objects = Hashtable.newFrom({"CardSlot": gdjs.Untitled_32sceneCode.GDCardSlotObjects1});
 gdjs.Untitled_32sceneCode.mapOfGDgdjs_9546Untitled_959532sceneCode_9546GDPlaying_95959595CardObjects2Objects = Hashtable.newFrom({"Playing_Card": gdjs.Untitled_32sceneCode.GDPlaying_9595CardObjects2});
-gdjs.Untitled_32sceneCode.userFunc0x95e028 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0xe04078 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -1215,7 +1215,7 @@ gdjs.Untitled_32sceneCode.eventsList13 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x95e028(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xe04078(runtimeScene);
 
 }
 
@@ -1598,7 +1598,7 @@ gdjs.Untitled_32sceneCode.eventsList18(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xe475d8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x10e40f8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const gridVar = runtimeScene.getVariables().get("Grid");
   const totalVar = runtimeScene.getVariables().get("TotalScore");
@@ -1656,7 +1656,7 @@ gdjs.Untitled_32sceneCode.eventsList20 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xe475d8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x10e40f8(runtimeScene);
 
 }
 
@@ -1954,7 +1954,7 @@ gdjs.copyArray(runtimeScene.getObjects("CardSlot"), gdjs.Untitled_32sceneCode.GD
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xfc27c8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xb608f8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const gridVar = runtimeScene.getVariables().get("Grid");
   const children = gridVar.getAllChildrenArray();
@@ -2009,7 +2009,7 @@ gdjs.Untitled_32sceneCode.eventsList26 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xfc27c8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xb608f8(runtimeScene);
 
 }
 
@@ -2074,7 +2074,7 @@ gdjs.copyArray(runtimeScene.getObjects("RowScore5"), gdjs.Untitled_32sceneCode.G
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xa15880 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xf879f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const stored = runtimeScene.getGame().getVariables().get("MyPlayerName").getAsString();
   runtimeScene.getVariables().get("MyPlayerName").setString(stored || "");
@@ -2084,7 +2084,7 @@ gdjs.Untitled_32sceneCode.eventsList27 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xa15880(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xf879f0(runtimeScene);
 
 }
 
@@ -2135,7 +2135,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xe3cc30 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xf53580 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const objs = runtimeScene.getObjects("NameInput");
   let name = "";
@@ -2145,7 +2145,7 @@ if (isConditionTrue_0) {
   runtimeScene.getVariables().get("MyPlayerName").setString(name);
   runtimeScene.getGame().getVariables().get("MyPlayerName").setString(name);
 };
-gdjs.Untitled_32sceneCode.userFunc0xf0db90 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0x1039f10 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   runtimeScene.getGame().getVariables().get("MyPlayerName").setString("Guest");
 };
@@ -2154,7 +2154,7 @@ gdjs.Untitled_32sceneCode.eventsList29 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xf0db90(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x1039f10(runtimeScene);
 
 }
 
@@ -2162,7 +2162,7 @@ gdjs.Untitled_32sceneCode.userFunc0xf0db90(runtimeScene);
 };gdjs.Untitled_32sceneCode.mapOfGDgdjs_9546Untitled_959532sceneCode_9546GDNamePromptObjects2Objects = Hashtable.newFrom({"NamePrompt": gdjs.Untitled_32sceneCode.GDNamePromptObjects2});
 gdjs.Untitled_32sceneCode.mapOfGDgdjs_9546Untitled_959532sceneCode_9546GDNameInputObjects2Objects = Hashtable.newFrom({"NameInput": gdjs.Untitled_32sceneCode.GDNameInputObjects2});
 gdjs.Untitled_32sceneCode.mapOfGDgdjs_9546Untitled_959532sceneCode_9546GDContinueButtonObjects2Objects = Hashtable.newFrom({"ContinueButton": gdjs.Untitled_32sceneCode.GDContinueButtonObjects2});
-gdjs.Untitled_32sceneCode.userFunc0xfdf740 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0x1199fe0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const name = runtimeScene.getVariables().get("MyPlayerName").getAsString();
   runtimeScene.getGame().getVariables().get("MyPlayerName").setString(name);
@@ -2172,7 +2172,7 @@ gdjs.Untitled_32sceneCode.eventsList30 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xfdf740(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x1199fe0(runtimeScene);
 
 }
 
@@ -2182,7 +2182,7 @@ gdjs.Untitled_32sceneCode.userFunc0xfdf740(runtimeScene);
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xe3cc30(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xf53580(runtimeScene);
 
 }
 
@@ -2388,7 +2388,7 @@ gdjs.Untitled_32sceneCode.eventsList31(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x103b138 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xa4a110 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const raw = runtimeScene.getVariables().get("TmpSetName").getAsString();
   const sep = raw.indexOf(";");
@@ -2403,7 +2403,7 @@ gdjs.Untitled_32sceneCode.eventsList33 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x103b138(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xa4a110(runtimeScene);
 
 }
 
@@ -2793,7 +2793,7 @@ gdjs.copyArray(runtimeScene.getObjects("PlayAgainButton"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xa85da0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xdb3380 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const ids = [];
   for (let s = 1; s <= 4; s++) { for (let r = 2; r <= 14; r++) { ids.push(s * 100 + r); } }
@@ -2810,7 +2810,7 @@ gdjs.Untitled_32sceneCode.eventsList37 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xa85da0(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xdb3380(runtimeScene);
 
 }
 
@@ -2836,7 +2836,7 @@ gdjs.Untitled_32sceneCode.eventsList38 = function(runtimeScene) {
 
 };gdjs.Untitled_32sceneCode.eventsList39 = function(runtimeScene) {
 
-};gdjs.Untitled_32sceneCode.userFunc0xffeec0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x1146d20 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const deckVar = runtimeScene.getVariables().get("Deck");
   const gridVar = runtimeScene.getVariables().get("Grid");
@@ -2923,7 +2923,7 @@ gdjs.Untitled_32sceneCode.localVariables.pop();
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xffeec0(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x1146d20(runtimeScene);
 
 }
 
@@ -3554,7 +3554,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xeee770 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x9ea420 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const raw = runtimeScene.getVariables().get("LBRaw").getAsString();
   const rows = [];
@@ -3660,7 +3660,7 @@ gdjs.Untitled_32sceneCode.localVariables.pop();
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xeee770(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x9ea420(runtimeScene);
 
 }
 
@@ -3914,7 +3914,7 @@ gdjs.Untitled_32sceneCode.eventsList50(runtimeScene);} //End of subevents
 
 }
 
-};gdjs.Untitled_32sceneCode.userFunc0xb88d10 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xfa2158 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const ids = [];
   for (let s = 1; s <= 4; s++) { for (let r = 2; r <= 14; r++) { ids.push(s * 100 + r); } }
@@ -3931,7 +3931,7 @@ gdjs.Untitled_32sceneCode.eventsList52 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xb88d10(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xfa2158(runtimeScene);
 
 }
 
@@ -3974,7 +3974,7 @@ gdjs.copyArray(gdjs.Untitled_32sceneCode.GDPlayAgainButtonObjects1, gdjs.Untitle
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xfeddb8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xbc1ae8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -4024,7 +4024,7 @@ gdjs.Untitled_32sceneCode.eventsList53 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xfeddb8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xbc1ae8(runtimeScene);
 
 }
 
@@ -4394,7 +4394,7 @@ gdjs.copyArray(runtimeScene.getObjects("StartGameButton"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xc397e8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xe57340 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const ids = [];
   for (let s = 1; s <= 4; s++) { for (let r = 2; r <= 14; r++) { ids.push(s * 100 + r); } }
@@ -4411,7 +4411,7 @@ gdjs.Untitled_32sceneCode.eventsList57 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xc397e8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xe57340(runtimeScene);
 
 }
 
@@ -5154,7 +5154,7 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x1196f48 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x114cfe0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var peerId = runtimeScene.getVariables().get("CurrentLobbyID").getAsString();
@@ -5176,7 +5176,7 @@ gdjs.Untitled_32sceneCode.eventsList66 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x1196f48(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x114cfe0(runtimeScene);
 
 }
 
@@ -5202,7 +5202,7 @@ gdjs.copyArray(runtimeScene.getObjects("InviteCopiedText"), gdjs.Untitled_32scen
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xf0be30 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xded730 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var h = window.location.hash || "";
@@ -5217,7 +5217,7 @@ gdjs.Untitled_32sceneCode.eventsList67 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xf0be30(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xded730(runtimeScene);
 
 }
 
@@ -5473,7 +5473,7 @@ gdjs.Untitled_32sceneCode.eventsList67(runtimeScene);} //End of subevents
 
 }
 
-};gdjs.Untitled_32sceneCode.userFunc0xf190e8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd3b670 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var hid = "";
@@ -5489,12 +5489,12 @@ gdjs.Untitled_32sceneCode.eventsList69 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xf190e8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd3b670(runtimeScene);
 
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xfc09c8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xcbc848 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var objs = runtimeScene.getObjects("RoomCodeInput");
@@ -5509,12 +5509,12 @@ gdjs.Untitled_32sceneCode.eventsList70 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xfc09c8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xcbc848(runtimeScene);
 
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x957e80 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd24b78 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var sc3 = runtimeScene.getVariables().get("MyPlayerName").getAsString() || "";
@@ -5534,7 +5534,7 @@ gdjs.Untitled_32sceneCode.eventsList71 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x957e80(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd24b78(runtimeScene);
 
 }
 
@@ -5560,7 +5560,7 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xa28fa8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x10356a8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var data = runtimeScene.getVariables().get("TmpSetName").getAsString() || "";
@@ -5588,7 +5588,7 @@ gdjs.Untitled_32sceneCode.eventsList72 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xa28fa8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x10356a8(runtimeScene);
 
 }
 
@@ -6179,7 +6179,7 @@ gdjs.Untitled_32sceneCode.eventsList72(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x6945c0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xfb6668 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const ids = [];
   for (let s = 1; s <= 4; s++) { for (let r = 2; r <= 14; r++) { ids.push(s * 100 + r); } }
@@ -6191,7 +6191,7 @@ gdjs.Untitled_32sceneCode.eventsList72(runtimeScene);} //End of subevents
   vars.get("SharedCardRank").setNumber(picked[0] % 100);
   vars.get("SharedCardSuit").setNumber(Math.trunc(picked[0] / 100));
 };
-gdjs.Untitled_32sceneCode.userFunc0xf10760 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0xfb6950 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -6200,6 +6200,11 @@ gdjs.Untitled_32sceneCode.userFunc0xf10760 = function GDJSInlineCode(runtimeScen
     try { n = plist.getChildrenCount(); } catch (e) {}
     for (var r = 0; r < n; r++) { try { plist.getChildAt(r).getChild("PlacedThisRound").setBoolean(false); } catch (er) {} }
     try { vars.get("RoundPlacementsCount").setNumber(0); } catch (er2) {}
+    try { vars.get("CardsPlaced").setNumber(0); } catch (er3) {}
+    try { vars.get("AppliedRound").setNumber(0); } catch (er4) {}
+    try { vars.get("LocalRound").setNumber(1); } catch (er5) {}
+    try { vars.get("RoundLocked").setBoolean(false); } catch (er6) {}
+    try { vars.get("CanPlaceCard").setBoolean(true); } catch (er7) {}
     var rows = [];
     for (var k = 0; k < n; k++) {
       var nm = "";
@@ -6221,7 +6226,7 @@ gdjs.Untitled_32sceneCode.eventsList74 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x6945c0(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xfb6668(runtimeScene);
 
 }
 
@@ -6229,7 +6234,7 @@ gdjs.Untitled_32sceneCode.userFunc0x6945c0(runtimeScene);
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xf10760(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xfb6950(runtimeScene);
 
 }
 
@@ -6263,7 +6268,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xecb260 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x11df990 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   const raw = runtimeScene.getVariables().get("P2PDealData").getAsString();
   const norm = raw.indexOf(",") >= 0 ? raw : raw.replace(/;/g, ",");
@@ -6300,7 +6305,7 @@ gdjs.Untitled_32sceneCode.eventsList75 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xecb260(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x11df990(runtimeScene);
 
 }
 
@@ -6470,7 +6475,7 @@ gdjs.copyArray(runtimeScene.getObjects("Playing_Card"), gdjs.Untitled_32sceneCod
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x968e40 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x11e4628 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     const raw = runtimeScene.getVariables().get("P2PCardData").getAsString();
@@ -6520,7 +6525,7 @@ gdjs.Untitled_32sceneCode.eventsList76 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x968e40(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x11e4628(runtimeScene);
 
 }
 
@@ -6539,7 +6544,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xa01480 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x11ffdd8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var data = runtimeScene.getVariables().get("TmpSetName").getAsString() || "";
@@ -6591,7 +6596,7 @@ let isConditionTrue_0 = false;
     }
   } catch (e) {}
 };
-gdjs.Untitled_32sceneCode.userFunc0xffdb88 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0x12006b0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -6619,7 +6624,7 @@ gdjs.Untitled_32sceneCode.eventsList77 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xa01480(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x11ffdd8(runtimeScene);
 
 }
 
@@ -6627,7 +6632,7 @@ gdjs.Untitled_32sceneCode.userFunc0xa01480(runtimeScene);
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xffdb88(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x12006b0(runtimeScene);
 
 }
 
@@ -6905,7 +6910,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xec94a0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd19048 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var plist = runtimeScene.getVariables().get("PlayersList");
@@ -6948,7 +6953,7 @@ gdjs.Untitled_32sceneCode.eventsList79 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xec94a0(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd19048(runtimeScene);
 
 }
 
@@ -6975,7 +6980,7 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xe5ef48 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x112d830 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7002,7 +7007,7 @@ gdjs.Untitled_32sceneCode.eventsList80 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xe5ef48(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x112d830(runtimeScene);
 
 }
 
@@ -7022,7 +7027,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x1039d60 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd22290 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var plist = runtimeScene.getVariables().get("PlayersList");
@@ -7039,7 +7044,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
     runtimeScene.getVariables().get("AllDone").setNumber((all && placed >= n) ? 1 : 0);
   } catch (e) {}
 };
-gdjs.Untitled_32sceneCode.userFunc0x93b4c8 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0xd22a48 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7082,7 +7087,7 @@ gdjs.Untitled_32sceneCode.eventsList81 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x93b4c8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd22a48(runtimeScene);
 
 }
 
@@ -7125,7 +7130,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x1039d60(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd22290(runtimeScene);
 
 }
 
@@ -7166,7 +7171,7 @@ gdjs.Untitled_32sceneCode.eventsList81(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x9f4018 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xe55898 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7207,7 +7212,7 @@ gdjs.Untitled_32sceneCode.eventsList81(runtimeScene);} //End of subevents
     }
   } catch (e) {}
 };
-gdjs.Untitled_32sceneCode.userFunc0xcbf0c8 = function GDJSInlineCode(runtimeScene) {
+gdjs.Untitled_32sceneCode.userFunc0x951f30 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7235,7 +7240,7 @@ gdjs.Untitled_32sceneCode.eventsList83 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xcbf0c8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x951f30(runtimeScene);
 
 }
 
@@ -7266,7 +7271,7 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x9f4018(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xe55898(runtimeScene);
 
 }
 
@@ -7286,7 +7291,7 @@ gdjs.Untitled_32sceneCode.eventsList83(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x957d30 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x952c70 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var sc = runtimeScene.getVariables().get("MyPlayerName").getAsString() || "";
@@ -7306,7 +7311,7 @@ gdjs.Untitled_32sceneCode.eventsList85 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x957d30(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x952c70(runtimeScene);
 
 }
 
@@ -7323,7 +7328,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xa167e8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x953750 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var sc2 = runtimeScene.getVariables().get("MyPlayerName").getAsString() || "";
@@ -7343,7 +7348,7 @@ gdjs.Untitled_32sceneCode.eventsList86 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xa167e8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x953750(runtimeScene);
 
 }
 
@@ -7360,7 +7365,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xce1058 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xcd41f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7408,7 +7413,7 @@ gdjs.Untitled_32sceneCode.eventsList87 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xce1058(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xcd41f0(runtimeScene);
 
 }
 
@@ -7481,7 +7486,7 @@ gdjs.copyArray(runtimeScene.getObjects("StartGameButton"), gdjs.Untitled_32scene
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xaace38 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xf65050 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7507,7 +7512,7 @@ gdjs.Untitled_32sceneCode.eventsList88 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xaace38(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xf65050(runtimeScene);
 
 }
 
@@ -7545,7 +7550,7 @@ gdjs.copyArray(runtimeScene.getObjects("LobbyRosterTitle"), gdjs.Untitled_32scen
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xea8de8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x11e1430 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7554,6 +7559,14 @@ gdjs.copyArray(runtimeScene.getObjects("LobbyRosterTitle"), gdjs.Untitled_32scen
     try { n = plist.getChildrenCount(); } catch (e) {}
     vars.get("TotalPlayers").setNumber(n);
     vars.get("RoundPlacementsCount").setNumber(0);
+    vars.get("CurrentRound").setNumber(1);
+    vars.get("CardsPlaced").setNumber(0);
+    vars.get("AppliedRound").setNumber(0);
+    vars.get("LocalRound").setNumber(1);
+    vars.get("RoundLocked").setBoolean(false);
+    vars.get("CanPlaceCard").setBoolean(true);
+    try { vars.get("SharedCardRank").setNumber(0); } catch (e9) {}
+    try { vars.get("SharedCardSuit").setNumber(0); } catch (e10) {}
     for (var k = 0; k < n; k++) { try { plist.getChildAt(k).getChild("PlacedThisRound").setBoolean(false); } catch (e2) {} }
   } catch (e) {}
 };
@@ -7562,12 +7575,12 @@ gdjs.Untitled_32sceneCode.eventsList89 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xea8de8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x11e1430(runtimeScene);
 
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xe09bb8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x11e3048 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7598,12 +7611,104 @@ gdjs.Untitled_32sceneCode.eventsList90 = function(runtimeScene) {
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xe09bb8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x11e3048(runtimeScene);
 
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0x119acd8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0x112e988 = function GDJSInlineCode(runtimeScene) {
+"use strict";
+  try {
+    var vars = runtimeScene.getVariables();
+    var plist = vars.get("PlayersList");
+    var n = 0;
+    try { n = plist.getChildrenCount(); } catch (e) {}
+    var rows = [];
+    for (var k = 0; k < n; k++) {
+      var nm = "";
+      var sc = 0;
+      try { nm = plist.getChildAt(k).getChild("Name").getAsString(); } catch (e2) {}
+      try { sc = plist.getChildAt(k).getChild("Score").getAsNumber(); } catch (e3) {}
+      nm = (nm || "").toString().trim();
+      if (nm === "") { continue; }
+      rows.push(nm + ": " + sc);
+    }
+    var text = rows.join("\n");
+    vars.get("LeaderboardStr").setString(text);
+    vars.get("FinalRankStr").setString(text);
+    var pkt = vars.get("CurrentRound").getAsNumber() + "|" + vars.get("SharedCardRank").getAsNumber() + "|" + vars.get("SharedCardSuit").getAsNumber() + "|" + text;
+    vars.get("StatePacket").setString(pkt);
+  } catch (e) {}
+};
+gdjs.Untitled_32sceneCode.eventsList91 = function(runtimeScene) {
+
+{
+
+
+gdjs.Untitled_32sceneCode.userFunc0x112e988(runtimeScene);
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.p2p.sendDataToAll("GameState", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
+}
+}
+
+}
+
+
+};gdjs.Untitled_32sceneCode.userFunc0x112f440 = function GDJSInlineCode(runtimeScene) {
+"use strict";
+  try {
+    var vars = runtimeScene.getVariables();
+    var plist = vars.get("PlayersList");
+    var n = 0;
+    try { n = plist.getChildrenCount(); } catch (e) {}
+    var rows = [];
+    for (var k = 0; k < n; k++) {
+      var nm = "";
+      var sc = 0;
+      try { nm = plist.getChildAt(k).getChild("Name").getAsString(); } catch (e2) {}
+      try { sc = plist.getChildAt(k).getChild("Score").getAsNumber(); } catch (e3) {}
+      nm = (nm || "").toString().trim();
+      if (nm === "") { continue; }
+      rows.push(nm + ": " + sc);
+    }
+    var text = rows.join("\n");
+    vars.get("LeaderboardStr").setString(text);
+    vars.get("FinalRankStr").setString(text);
+    var pkt = vars.get("CurrentRound").getAsNumber() + "|" + vars.get("SharedCardRank").getAsNumber() + "|" + vars.get("SharedCardSuit").getAsNumber() + "|" + text;
+    vars.get("StatePacket").setString(pkt);
+  } catch (e) {}
+};
+gdjs.Untitled_32sceneCode.eventsList92 = function(runtimeScene) {
+
+{
+
+
+gdjs.Untitled_32sceneCode.userFunc0x112f440(runtimeScene);
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{gdjs.evtTools.p2p.sendDataToAll("GameState", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
+}
+}
+
+}
+
+
+};gdjs.Untitled_32sceneCode.userFunc0x112ff68 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -7652,7 +7757,7 @@ gdjs.Untitled_32sceneCode.userFunc0xe09bb8(runtimeScene);
     }
   } catch (e) {}
 };
-gdjs.Untitled_32sceneCode.eventsList91 = function(runtimeScene) {
+gdjs.Untitled_32sceneCode.eventsList93 = function(runtimeScene) {
 
 {
 
@@ -7660,6 +7765,16 @@ gdjs.Untitled_32sceneCode.eventsList91 = function(runtimeScene) {
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(59).getAsBoolean();
+}
+}
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("LobbyRosterPanel"), gdjs.Untitled_32sceneCode.GDLobbyRosterPanelObjects3);
@@ -7695,12 +7810,12 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.eventsList92 = function(runtimeScene) {
+};gdjs.Untitled_32sceneCode.eventsList94 = function(runtimeScene) {
 
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0x119acd8(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0x112ff68(runtimeScene);
 
 }
 
@@ -7732,7 +7847,7 @@ gdjs.copyArray(runtimeScene.getObjects("LobbyRosterText"), gdjs.Untitled_32scene
 }
 
 { //Subevents
-gdjs.Untitled_32sceneCode.eventsList91(runtimeScene);} //End of subevents
+gdjs.Untitled_32sceneCode.eventsList93(runtimeScene);} //End of subevents
 }
 
 }
@@ -7981,7 +8096,7 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.userFunc0xdb3228 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Untitled_32sceneCode.userFunc0xd03788 = function GDJSInlineCode(runtimeScene) {
 "use strict";
   try {
     var vars = runtimeScene.getVariables();
@@ -8008,12 +8123,12 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
     } catch (e) {}
   } catch (e) {}
 };
-gdjs.Untitled_32sceneCode.eventsList93 = function(runtimeScene) {
+gdjs.Untitled_32sceneCode.eventsList95 = function(runtimeScene) {
 
 {
 
 
-gdjs.Untitled_32sceneCode.userFunc0xdb3228(runtimeScene);
+gdjs.Untitled_32sceneCode.userFunc0xd03788(runtimeScene);
 
 }
 
@@ -8084,7 +8199,7 @@ gdjs.copyArray(runtimeScene.getObjects("StatusText"), gdjs.Untitled_32sceneCode.
 }
 
 
-};gdjs.Untitled_32sceneCode.eventsList94 = function(runtimeScene) {
+};gdjs.Untitled_32sceneCode.eventsList96 = function(runtimeScene) {
 
 {
 
@@ -8126,8 +8241,9 @@ isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN
 if (isConditionTrue_0) {
 {gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "GameStateHeartbeat");
 }
-{gdjs.evtTools.p2p.sendDataToAll("GameState", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
-}
+
+{ //Subevents
+gdjs.Untitled_32sceneCode.eventsList91(runtimeScene);} //End of subevents
 }
 
 }
@@ -8148,8 +8264,9 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).setBoolean(false);
 }
-{gdjs.evtTools.p2p.sendDataToAll("GameState", runtimeScene.getScene().getVariables().getFromIndex(6).getAsString());
-}
+
+{ //Subevents
+gdjs.Untitled_32sceneCode.eventsList92(runtimeScene);} //End of subevents
 }
 
 }
@@ -8176,7 +8293,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.Untitled_32sceneCode.eventsList92(runtimeScene);} //End of subevents
+gdjs.Untitled_32sceneCode.eventsList94(runtimeScene);} //End of subevents
 }
 
 }
@@ -8248,13 +8365,13 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.Untitled_32sceneCode.eventsList93(runtimeScene);} //End of subevents
+gdjs.Untitled_32sceneCode.eventsList95(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.Untitled_32sceneCode.eventsList95 = function(runtimeScene) {
+};gdjs.Untitled_32sceneCode.eventsList97 = function(runtimeScene) {
 
 {
 
@@ -8770,6 +8887,11 @@ if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 {isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(59).getAsBoolean();
 }
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() == 0);
+}
+}
 }
 }
 if (isConditionTrue_0) {
@@ -9164,7 +9286,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Untitled_32sceneCode.eventsList94(runtimeScene);
+gdjs.Untitled_32sceneCode.eventsList96(runtimeScene);
 }
 
 
@@ -9209,6 +9331,76 @@ gdjs.copyArray(runtimeScene.getObjects("LiveLeaderboard"), gdjs.Untitled_32scene
 }
 {for(var i = 0, len = gdjs.Untitled_32sceneCode.GDLiveLeaderboardObjects1.length ;i < len;++i) {
     gdjs.Untitled_32sceneCode.GDLiveLeaderboardObjects1[i].setZOrder(100);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(27).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() >= 1);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() >= 1);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("CopyInviteButton"), gdjs.Untitled_32sceneCode.GDCopyInviteButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("InviteCopiedText"), gdjs.Untitled_32sceneCode.GDInviteCopiedTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("LobbyRosterPanel"), gdjs.Untitled_32sceneCode.GDLobbyRosterPanelObjects1);
+gdjs.copyArray(runtimeScene.getObjects("LobbyRosterText"), gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("LobbyRosterTitle"), gdjs.Untitled_32sceneCode.GDLobbyRosterTitleObjects1);
+gdjs.copyArray(runtimeScene.getObjects("RoomIDText"), gdjs.Untitled_32sceneCode.GDRoomIDTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("StartGameButton"), gdjs.Untitled_32sceneCode.GDStartGameButtonObjects1);
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDLobbyRosterPanelObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDLobbyRosterPanelObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDLobbyRosterTitleObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDLobbyRosterTitleObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDRoomIDTextObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDRoomIDTextObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDCopyInviteButtonObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDCopyInviteButtonObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDStartGameButtonObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDStartGameButtonObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.Untitled_32sceneCode.GDInviteCopiedTextObjects1.length ;i < len;++i) {
+    gdjs.Untitled_32sceneCode.GDInviteCopiedTextObjects1[i].hide();
 }
 }
 }
@@ -9534,7 +9726,7 @@ gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects4.length = 0;
 gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects5.length = 0;
 gdjs.Untitled_32sceneCode.GDLobbyRosterTextObjects6.length = 0;
 
-gdjs.Untitled_32sceneCode.eventsList95(runtimeScene);
+gdjs.Untitled_32sceneCode.eventsList97(runtimeScene);
 gdjs.Untitled_32sceneCode.GDCardSlotObjects1.length = 0;
 gdjs.Untitled_32sceneCode.GDCardSlotObjects2.length = 0;
 gdjs.Untitled_32sceneCode.GDCardSlotObjects3.length = 0;
