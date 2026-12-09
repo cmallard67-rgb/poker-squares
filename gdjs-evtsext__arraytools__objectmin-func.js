@@ -10,7 +10,7 @@ gdjs.evtsExt__ArrayTools__ObjectMin.idToCallbackMap = new Map();
 gdjs.evtsExt__ArrayTools__ObjectMin.GDObjectArgObjects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectMin.userFunc0x10c4068 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectMin.userFunc0x1451330 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable[]} */
 const internalArray = eventsFunctionContext.getArgument("ArrayArg").getAllChildrenArray();
@@ -41,7 +41,7 @@ gdjs.evtsExt__ArrayTools__ObjectMin.eventsList0 = function(runtimeScene, eventsF
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectMin.userFunc0x10c4068(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectMin.userFunc0x1451330(runtimeScene, eventsFunctionContext);
 
 }
 

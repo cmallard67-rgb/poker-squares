@@ -10,7 +10,7 @@ gdjs.evtsExt__ArrayTools__ObjectSplitString.idToCallbackMap = new Map();
 gdjs.evtsExt__ArrayTools__ObjectSplitString.GDObjectArgObjects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectSplitString.userFunc0x10ba498 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectSplitString.userFunc0x144d3a0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -30,7 +30,7 @@ gdjs.evtsExt__ArrayTools__ObjectSplitString.eventsList0 = function(runtimeScene,
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectSplitString.userFunc0x10ba498(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectSplitString.userFunc0x144d3a0(runtimeScene, eventsFunctionContext);
 
 }
 

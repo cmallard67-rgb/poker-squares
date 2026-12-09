@@ -11,7 +11,7 @@ gdjs.evtsExt__ArrayTools__ObjectSlice.GDObjectArgObjects1= [];
 gdjs.evtsExt__ArrayTools__ObjectSlice.GDObjectArg1Objects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectSlice.userFunc0xdc5258 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectSlice.userFunc0x932948 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -44,7 +44,7 @@ gdjs.evtsExt__ArrayTools__ObjectSlice.eventsList0 = function(runtimeScene, event
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectSlice.userFunc0xdc5258(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectSlice.userFunc0x932948(runtimeScene, eventsFunctionContext);
 
 }
 

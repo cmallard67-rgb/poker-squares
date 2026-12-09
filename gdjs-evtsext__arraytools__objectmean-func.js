@@ -10,7 +10,7 @@ gdjs.evtsExt__ArrayTools__ObjectMean.idToCallbackMap = new Map();
 gdjs.evtsExt__ArrayTools__ObjectMean.GDObjectArgObjects1= [];
 
 
-gdjs.evtsExt__ArrayTools__ObjectMean.userFunc0x10c4068 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__ObjectMean.userFunc0x1460328 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable[]} */
 const internalArray = eventsFunctionContext.getArgument("ArrayArg").getAllChildrenArray();
@@ -26,7 +26,7 @@ gdjs.evtsExt__ArrayTools__ObjectMean.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__ArrayTools__ObjectMean.userFunc0x10c4068(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__ObjectMean.userFunc0x1460328(runtimeScene, eventsFunctionContext);
 
 }
 

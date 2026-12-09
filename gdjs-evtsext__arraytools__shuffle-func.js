@@ -9,7 +9,7 @@ gdjs.evtsExt__ArrayTools__Shuffle = {};
 gdjs.evtsExt__ArrayTools__Shuffle.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ArrayTools__Shuffle.userFunc0xda1c30 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__Shuffle.userFunc0xdfd378 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable} */
 const array = eventsFunctionContext.getArgument("ArrayArg");
@@ -25,7 +25,7 @@ gdjs.evtsExt__ArrayTools__Shuffle.eventsList0 = function(runtimeScene, eventsFun
 {
 
 
-gdjs.evtsExt__ArrayTools__Shuffle.userFunc0xda1c30(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__Shuffle.userFunc0xdfd378(runtimeScene, eventsFunctionContext);
 
 }
 
