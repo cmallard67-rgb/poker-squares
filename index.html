@@ -1,6 +1,36 @@
 <!DOCTYPE html>
 <html>
 <head>
+<script>
+(function() {
+  const OrigRTCPeerConnection = window.RTCPeerConnection || window.webkitRTCPeerConnection;
+  if (OrigRTCPeerConnection) {
+    const WrappedRTCPeerConnection = function(config, constraints) {
+      config = config || {};
+      const customTurn = [
+        {
+          urls: "turn:YOUR_METERED_TURN_URL:80",
+          username: "YOUR_USERNAME",
+          credential: "YOUR_PASSWORD"
+        },
+        {
+          urls: "turns:YOUR_METERED_TURN_URL:443?transport=tcp",
+          username: "YOUR_USERNAME",
+          credential: "YOUR_PASSWORD"
+        }
+      ];
+      config.iceServers = (config.iceServers || []).concat(customTurn);
+      return new OrigRTCPeerConnection(config, constraints);
+    };
+    WrappedRTCPeerConnection.prototype = OrigRTCPeerConnection.prototype;
+    window.RTCPeerConnection = WrappedRTCPeerConnection;
+    if (window.webkitRTCPeerConnection) {
+      window.webkitRTCPeerConnection = WrappedRTCPeerConnection;
+    }
+  }
+})();
+</script>
+
     <meta charset="UTF-8"/>
     <link rel="manifest" href="manifest.webmanifest">
 
